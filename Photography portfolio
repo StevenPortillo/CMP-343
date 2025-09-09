@@ -1,0 +1,300 @@
+<!DOCTYPE HTML>
+<!--
+	Big Picture by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Steven's Photo Gallery</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		
+		
+		
+		<!-- Google font-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barrio&display=swap" rel="stylesheet">
+	</head>
+	
+	<!-- Favicon-->
+	<link rel="icon" type = "image/png" href  = "images/cam logo2.png" </l>	 
+	
+		  
+	<style>
+		
+		.box{ -webkit-border-radius: 20px;
+					border-radius: 20px;
+		background-color: rgba(245, 247, 247, 0.8);
+		color: rgba(245, 247, 247, 0.9);}
+		
+		p { color: black}
+		
+		header h2 {
+			font-family: "Barrio", system-ui;
+		color: black; font-size: 200%;}
+		p1{color: white}
+		header h1 {font-family: "Borel",cursive}
+		header h1{font-size: 300%}
+			
+		p1{ color:azure}	
+	/* Three */
+
+	#three {
+		background: url("images/overlay.png"), url("images/three.jpg");
+		background-size: 256px 256px, cover;
+		background-attachment: fixed, fixed;
+		background-position: top left, center center;
+	}
+		
+		#header {height: 8%}
+		#work {background-color: azure}
+		
+		/* Camera slide */
+		#cam {
+		background: url("images/overlay.png"), url("images/CannonD4000.jpeg");
+		background-size: 256px 256px, cover;
+		background-attachment: fixed, fixed;
+		background-position: top left, center center;
+		}
+		
+		
+			#header {background-color:mediumpurple;font-size: 20px;}
+		
+		#header h1 {color: black; 
+				font-family: "Barrio", system-ui;
+		     	font-weight: 400;
+  			    font-style: normal;
+				font-size: 140%}
+			
+			
+			#footer {background-color:mediumslateblue; color:black}
+		
+			
+		#header h1{ color: black}  /*font color*/
+			
+			/* naviagtion link color*/
+		#header nav a:link{color:black}
+		#header nava:visited{color:orangered}
+		#header nav a:hover{color:magenta}
+		#header nav a:active{color:saddlebrown}
+		
+			
+			
+			</style>
+	
+	
+	
+	
+	
+	<body class="is-preload">
+
+		<!-- Header -->
+			<header id="header">
+				<h1>Steven's Photography Portfolio</h1>
+				<nav>
+					<ul>
+						<li><a href="#intro">Introduction</a></li>
+						<li><a href="#one">What I Do</a></li>
+						<li><a href="#cam">Camera Info</a></li>
+						<li><a href="#two">Meet Me</a></li>
+						
+						<li><a href="#three">Extra info(Author)</a></li>
+						
+						<li><a href="#work">My work</a></li>
+						<li><a href="#contact">Contact Me</a></li>
+					</ul>
+				</nav>
+			</header>
+
+		<!-- Intro -->
+			<section id="intro" class="main style1 dark fullscreen">
+				<div class="content">
+					<header>
+						
+						<h1>Welcome to my website!!</h1>
+					</header>
+					
+					<p1><a>Welcome to the photo gallery, this is a responsive site template designed by Steven Portillo.</a><br />
+		</p1>
+					<footer>
+						<a href="#one" class="button style2 down">More</a>
+					</footer>
+				</div>
+			</section>
+
+		<!-- One -->
+			<section id="one" class="main style2 left dark fullscreen">
+				<div class="content box style2">
+					<header>
+						<h2>What I Do</h2>
+					</header>
+					<p>I like to take pictures when I go out and it seems like it'll be a good idea to capture some memories througth my Camera, a <a href = "#cam"> Cannon D4000</a>. 
+						</p>
+					<p>
+					[<a href = "#work">Gallery</a>]
+					</p>
+				</div>
+				<a href="#cam" class="button style2 down anchored">Next</a>
+			</section>
+		
+		
+		<!-- Cam Info -->
+		<section id="cam" class="main style2 right dark fullscreen">
+				<div class="content box style2">
+					<header>
+						<h2>Camera Info</h2>
+					</header>
+					<p>The Camera I use is the Cannon D4000, a DSLR. The Camera is a beginner level camera, some of it features are:  A photo, and video mode</p>
+					
+					
+					<p>Manual modes like Manual, Aperture Priority, and Shutter Priority.</p>
+					<p>An 18-55 mm lense included</p>
+					<p>A 2.7" LCD screen</p>
+					
+					<p><a href = "#one">"What I Do"</a></p>
+					
+					
+				</div>
+				<a href="#two" class="button style2 down anchored">Next</a>
+			</section>
+		
+
+		<!-- Two -->
+			<section id="two" class="main style2 right dark fullscreen">
+				<div class="content box style2">
+					<header>
+						<h2>Who I Am</h2>
+					</header>
+					<p>My name is Steven, I'm 20 years old. I was born in El Salvador, the smallest country in Central America.</p>
+				</div>
+				<a href="#three" class="button style2 down anchored">Next</a>
+			</section>
+
+
+
+
+<!-- Three (new)-->
+			<section id="three" class="main style2 left dark fullscreen"> <!--just wite left or right, lol-->
+				<div class="content box style2">
+					<header>
+						<h2>More info about Me</h2>
+					</header>
+					<p>I was born In El Salvador. When I was younger, My grandpa used to record me whenever I would particate in public events from school such as the independence day march. Which I enjoy, and then led to me having an idea to become a photgrpaher myself, but I wasn't until 2021 when I was able to get my own DSLR camera when a I joined a photography club in Hight School, which became the last drop in my love for taking pictures.</p>
+				</div>
+				<a href="#work" class="button style2 down anchored">Next</a>
+			</section>
+
+		<!-- Work -->
+			<section id="work" class="main style3 primary">
+				<div class="content">
+					<header>
+						<h2>My Work</h2>
+						<p>The following are some of the pictures I've taken during my little advetures.</p>
+					</header>
+
+					<!-- Gallery  -->
+						<div class="gallery">
+							<article class="from-left">
+								<a href="images/fulls/01.jpg" class="image fit"><img src="images/thumbs/01.jpg" title="Iron Man statue on BobaBox on October 5, 2024." alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/02.jpg" class="image fit"><img src="images/thumbs/02.jpg" title="Sophie at the Brox Zoo on October 7, 2024." alt="" /></a>
+							</article>
+							<article class="from-left">
+								<a href="images/fulls/03.jpg" class="image fit"><img src="images/thumbs/03.jpg" title="Ferry near the WhiteStone Park on July 08, 2023." alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/04.jpg" class="image fit"><img src="images/thumbs/04.jpg" title="Bunny at the Bronx Zoo on October 7, 2024." alt="" /></a>
+							</article>
+							<article class="from-left">
+								<a href="images/fulls/05.jpg" class="image fit"><img src="images/thumbs/05.jpg" title="Sophia playing on a Switch on January 31, 2022." alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/06.jpg" class="image fit"><img src="images/thumbs/06.jpg" title="Steve Trevor and Miles Morales Funko Pops, and other collectibles. Picture from March 26, 2022." alt="" /></a>
+							</article>
+							
+							
+							
+							
+							
+							<article class="from-left">
+								<a href="images/fulls/07.jpg" class="image fit"><img src="images/thumbs/07.jpg" title=" Noah at WhiteStone Park. August 5, 2023" alt="" /></a>
+							</article>
+							
+							<article class="from-right">
+								<a href="images/fulls/08.jpg" class="image fit"><img src="images/thumbs/08.jpg" title="Untermyer Gardens Conservacy. Picture from April 27, 2024" alt="" /></a>
+								
+								
+							</article>
+							
+						</div>
+					<p> 
+								<a href = "#one">  Back to "What I Do"</a>
+								</p>
+
+				</div>
+			</section>
+
+		<!-- Contact -->
+			<section id="contact" class="main style3 secondary">
+				<div class="content">
+					<header>
+						<h2>Say Hello!!</h2>
+						<p>If you have any questions contact me. 🙂</p>
+						<p> <a href= "mailto:portillosteven08@gmail.com"> portillosteven08@gmail.com </a> </p>
+						
+					</header>
+					
+						
+						<!--
+						<form method="post" action="#">
+							<div class="fields">
+								<div class="field half"><input type="text" name="name" placeholder="Name" /></div>
+								<div class="field half"><input type="email" name="email" placeholder="Email" /></div>
+								<div class="field"><textarea name="message" placeholder="Message" rows="6"></textarea></div>
+							</div>
+							<ul class="actions special">
+								<li><input type="submit" value="Send Message" /></li>
+							</ul>
+						</form>
+-->
+					</div>
+				</div>
+			</section>
+
+		<!-- Footer -->
+			<footer id="footer">
+
+				<!-- Icons -->
+					<ul class="icons">
+						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+						<li><a href="https://www.instagram.com/mark_7_photography/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						
+						<li><a href="#" class="icon brands fa-pinterest"><span class="label">Pinterest</span></a></li>
+					</ul>
+
+				<!-- Menu -->
+					<ul class="menu">
+						<li>&copy; Steven's photo gallery</li><li>Design by Steven Portillo</a></li>
+					</ul>
+
+			</footer>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.poptrox.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
